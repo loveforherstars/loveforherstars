@@ -1,12 +1,10 @@
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=noysjubileeyuuxs&color=yellow&style=flat-square"alt="profile views" />
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=noysjubileeyuuxs&color=blue&style=flat-square"alt="profile views" />
 
-
-, , for we will bring back the dawn, together. ' '
-
-![1000033144](https://github.com/user-attachments/assets/d72232af-8316-4a7e-a345-036dd7a8a0d5)
+mostly on mr , unresponsive unless u speak to me ^-^
 
 
 
+<img width="540" height="540" alt="tumblr_a11c56adbd2f4801cdafad787e84114d_dfddd469_540 gif" src="https://github.com/user-attachments/assets/5137fa6c-eead-4346-b5e0-c410beeebe2f" />
 
 
 
