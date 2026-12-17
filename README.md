@@ -4,7 +4,8 @@ mostly on mr , unresponsive unless u speak to me ^-^
 
 
 
-<img width="540" height="540" alt="tumblr_a11c56adbd2f4801cdafad787e84114d_dfddd469_540 gif" src="https://github.com/user-attachments/assets/5137fa6c-eead-4346-b5e0-c410beeebe2f" />
+![1000033739](https://github.com/user-attachments/assets/e7cef086-559a-4002-a10a-a19ade39d13b)
+
 
 
 
